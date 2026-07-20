@@ -1,0 +1,10 @@
+dataset/
+dataset_split/
+
+__pycache__/
+*.pyc
+
+.vscode/
+.DS_Store
+
+.ipynb_checkpoints/

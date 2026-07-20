@@ -1,0 +1,7 @@
+Waste_Type,Dominant_Microbe,Treatment,Decomposition_Days,Methane_Risk,Compost_Quality
+Organic,Bacillus subtilis,Composting,25,Low,High
+Organic,Lactobacillus plantarum,Composting,22,Low,High
+Organic,Aspergillus niger,Composting,28,Medium,High
+Organic,Saccharomyces cerevisiae,Bioenzyme,18,Low,Medium
+Organic,Actinomycetes,Vermicomposting,30,Low,High
+Recyclable,None,Recycling,0,None,None
