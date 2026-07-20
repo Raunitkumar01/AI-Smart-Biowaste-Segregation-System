@@ -1,24 +1,23 @@
-📌 Project Banner
+🌱 Banner
 
-📖 Overview
+📖 Project Overview
 
 ✨ Features
 
-🏗 System Architecture
+🏗 Architecture Diagram
 
 📂 Folder Structure
 
 🛠 Tech Stack
 
-⚙️ Installation
+⚙ Installation
 
-🚀 How to Run
+🚀 Usage
 
-📷 Screenshots
+📷 Dashboard Screenshots
 
-📈 Results
+📊 Results
 
 🔮 Future Scope
 
 👨‍💻 Author
-
